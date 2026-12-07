@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Thompson Crypto – crypto market trends, indicators and scenarios / Kriptovaliutų tendencijos, indikatoriai ir scenarijai">
-<title>Thompson Crypto</title>
+<meta name="description" content="THOMSON CRYPTO – crypto market trends, indicators and scenarios / Kriptovaliutų tendencijos, indikatoriai ir scenarijai">
+<title>THOMSON CRYPTO</title>
 <style>
 :root{
   --bg:#f6f7f9;--card:#ffffff;--text:#14171f;--muted:#6b7280;--line:#e5e7eb;
@@ -70,7 +70,7 @@ tbody tr:hover,tbody tr.sel{background:color-mix(in srgb,var(--accent) 10%,trans
 <div class="wrap">
   <header>
     <div>
-      <h1>Thompson Crypto</h1>
+      <h1>THOMSON CRYPTO</h1>
       <div class="muted" data-i="subtitle"></div>
     </div>
     <div class="controls">
@@ -178,7 +178,7 @@ const T = {
     error: 'Could not load data. The free API may be rate-limited; try again in a minute.',
     chartError: 'Chart data unavailable.',
     scenarioNote: 'Scenario band = ±1 standard deviation of recent price deviations from the 30-day linear trend. This is not a prediction.',
-    disclaimer: 'Thompson Crypto is an information tool, not financial advice. Crypto prices are highly volatile. Do your own research before investing.',
+    disclaimer: 'THOMSON CRYPTO is an information tool, not financial advice. Crypto prices are highly volatile. Do your own research before investing.',
     stale: 'Live prices are temporarily unavailable. Showing prices from {t}.',
     portfolio: 'My portfolio', pfValue: 'Value now', pfCost: 'Invested', pfPl: 'Profit / loss', pfAdd: 'Add purchase',
     pfAmount: 'Amount', pfBuy: 'Buy price', pfBuyLabel: 'Price per coin, USD', pfEmpty: 'No purchases yet. Choose a coin at the top, then enter the amount and the price you paid per coin.',
@@ -202,7 +202,7 @@ const T = {
     error: 'Nepavyko įkelti duomenų. Nemokamas API gali būti ribojamas; bandykite po minutės.',
     chartError: 'Grafiko duomenys nepasiekiami.',
     scenarioNote: 'Scenarijaus juosta = ±1 standartinis nuokrypis nuo 30 dienų tiesinės tendencijos. Tai nėra prognozė.',
-    disclaimer: 'Thompson Crypto yra informacinis įrankis, o ne finansinė rekomendacija. Kriptovaliutų kainos labai svyruoja. Prieš investuodami pasidomėkite pats.',
+    disclaimer: 'THOMSON CRYPTO yra informacinis įrankis, o ne finansinė rekomendacija. Kriptovaliutų kainos labai svyruoja. Prieš investuodami pasidomėkite pats.',
     stale: 'Naujausios kainos laikinai nepasiekiamos. Rodomos kainos: {t}.',
     portfolio: 'Mano portfelis', pfValue: 'Dabartinė vertė', pfCost: 'Investuota', pfPl: 'Pelnas / nuostolis', pfAdd: 'Pridėti pirkimą',
     pfAmount: 'Kiekis', pfBuy: 'Pirkimo kaina', pfBuyLabel: 'Vienos monetos kaina, USD', pfEmpty: 'Pirkimų dar nėra. Viršuje pasirinkite monetą, tada įrašykite kiekį ir vienos monetos pirkimo kainą.',
@@ -433,7 +433,7 @@ function notify(a) {
   document.getElementById('toasts').appendChild(el);
   // Some mobile browsers expose Notification but throw when it is constructed.
   try {
-    if ('Notification' in window && Notification.permission === 'granted') new Notification('Thompson Crypto', { body: text, tag: a.id });
+    if ('Notification' in window && Notification.permission === 'granted') new Notification('THOMSON CRYPTO', { body: text, tag: a.id });
   } catch (e) {}
 }
 
@@ -599,7 +599,7 @@ function setText(id, text, cls) {
 
 function render() {
   document.documentElement.lang = lang;
-  document.title = 'Thompson Crypto';
+  document.title = 'THOMSON CRYPTO';
   document.querySelectorAll('[data-i]').forEach(el => el.textContent = t(el.dataset.i));
   document.getElementById('langBtn').textContent = t('langBtn');
   document.getElementById('scenarioNote').textContent = t('scenarioNote');
